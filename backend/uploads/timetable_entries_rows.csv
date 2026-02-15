@@ -1,0 +1,51 @@
+id,program,branch,year,sem_roman,day,start_time,end_time,subject,professor_name,room
+08fb67bb-c62f-4f3f-a4dd-100ef20b5700,MTech,CSE (AIML),1,I,Thursday,14:00:00,15:00:00,AI,Dr. L. Sumalatha,PG-107
+0bedddb8-4c70-4a98-a77f-fa84e4bbd4fc,MTech,CSE,1,I,Monday,16:00:00,17:00:00,ADWDM Lab,Dr. M. H. M. Krishna Prasad,Lab
+0cb7cf6d-7432-4836-adf2-44a08d564cdd,MTech,CSE,1,I,Friday,14:00:00,15:00:00,ADWDM (Tutorial),Dr. M. H. M. Krishna Prasad,PG-208
+109b306a-cb64-41ff-ae82-830eaa402a5b,MTech,CSE (Cyber Security),1,I,Thursday,10:00:00,11:00:00,IOTS,Smt. M. Mythri Sridevi,PG-108
+14743578-68f1-4539-8fd8-b179f80d604e,MTech,CSE (Cyber Security),1,I,Friday,10:00:00,11:00:00,ACRYP,Smt. MSVMS Vyshnavi,PG-108
+1f27f00f-ec69-4bb5-9b44-9095dda54337,MTech,CSE (AIML),1,I,Wednesday,15:00:00,16:00:00,Seminar-I,Sri K. Raghu Ram / Smt. Mythri Sridevi,PG-107
+2108dee9-1ffa-48b9-8473-011c54f8add5,MTech,CSE,1,I,Monday,09:00:00,11:00:00,DSAA,Dr. T. Siva Rama Krishna,PG-208
+245fbcb6-5134-4ba8-8b2f-24b1a735e0e3,MTech,CSE (AIML),1,I,Thursday,09:00:00,12:00:00,AI Lab (RS Lab),Dr. L. Sumalatha / Smt. S. Usha Nag,RS Lab
+2788308b-abbe-4913-93c5-131053a91d12,MTech,CSE,1,I,Tuesday,14:00:00,16:00:00,DSAA Lab,Dr. T. Siva Rama Krishna,Lab
+27dfc038-a107-4bdc-89fe-4098f3d6b3c6,MTech,CSE (Cyber Security),1,I,Wednesday,09:00:00,10:00:00,IRTI,Smt. M. Aruna,PG-108
+2ee5818e-b0af-486c-93eb-7fbc137b73cc,MTech,CSE,1,I,Tuesday,10:00:00,11:00:00,SC,Dr. L. Sumalatha,PG-208
+2f7e08c4-a8c7-4e48-b999-d793d5ae53fd,MTech,CSE (AIML),1,I,Wednesday,09:00:00,10:00:00,ADSA,Sri K. Ravi Kiran,PG-107
+3ac655d8-ddd0-42e3-ac39-74d63c4624d0,MTech,CSE,1,I,Friday,10:00:00,11:00:00,DSAA (Tutorial),Dr. T. Siva Rama Krishna,PG-208
+3f7116b1-a3be-4daf-8073-11482c8bd333,MTech,CSE,1,I,Monday,14:00:00,16:00:00,ADWDM,Dr. M. H. M. Krishna Prasad,PG-208
+4156eae8-175f-47dd-8a31-10d917c0b373,MTech,CSE (AIML),1,I,Tuesday,11:00:00,12:00:00,ARVR,Smt. B. Sundara Leela,PG-107
+423e62c7-fba7-465a-9dcd-84446acee171,MTech,CSE (AIML),1,I,Friday,15:00:00,16:00:00,MML (Tutorial),Sri P. Rajasekhar,PG-107
+45a7c0ce-82ee-412b-b648-070880162526,MTech,CSE (Cyber Security),1,I,Friday,14:00:00,15:00:00,IRTI,Smt. M. Aruna,PG-108
+509524c6-a51b-4a63-96f5-bff5612a29d3,MTech,CSE (Cyber Security),1,I,Wednesday,15:00:00,16:00:00,MFCS (Tutorial),Sri G. V. Siva,PG-108
+54d67599-fa34-4126-8b8e-f392e657391e,MTech,CSE (Cyber Security),1,I,Thursday,09:00:00,10:00:00,ACRYP,Smt. MSVMS Vyshnavi,PG-108
+56d34833-ac2c-4ce7-a96e-b2632a5e9a83,MTech,CSE (Cyber Security),1,I,Friday,09:00:00,10:00:00,WAS,Smt. M. Lova Kumari,PG-108
+68d374d1-0d3b-4a01-9253-9330be2c71dc,MTech,CSE (AIML),1,I,Friday,09:00:00,10:00:00,HPC,Smt. B. Sundara Leela,PG-107
+6eb4e1b5-2503-44e3-a965-19d0b67b78b6,MTech,CSE,1,I,Tuesday,09:00:00,10:00:00,MSFCS,Dr. V.S.S.B.B.K. Sastry,PG-208
+70e9132b-4249-48b5-9a1c-ed3a09820da4,MTech,CSE (Cyber Security),1,I,Tuesday,14:00:00,15:00:00,IOT,Smt. M. Mythri Sridevi,PG-108
+77835968-8fd6-45dc-bdf0-b0784e2d6b3e,MTech,CSE,1,I,Monday,11:00:00,12:00:00,SC,Dr. L. Sumalatha,PG-208
+7a42cf85-00e8-41ba-aa0d-2589259258a3,MTech,CSE (AIML),1,I,Tuesday,15:00:00,16:00:00,HPC,Smt. B. Sundara Leela,PG-107
+7b99d468-a5b7-4ab9-b01f-789f0f3a94d3,MTech,CSE,1,I,Friday,15:00:00,16:00:00,ADWDM,Dr. M. H. M. Krishna Prasad,PG-208
+7bb0b3e1-baba-4f24-b44c-785e6eb76c7a,MTech,CSE,1,I,Wednesday,15:00:00,16:00:00,ARVR,Smt. B. Sundara Leela,PG-107
+7d30f926-bd4d-46ef-8a32-09bb5e8435b7,MTech,CSE (AIML),1,I,Monday,09:00:00,12:00:00,DW Lab (RS Lab),Dr. C. Chandra Sekhar / Smt. M. Kanthi Rekha,RS Lab
+90623ffd-f1c6-4fa9-befc-0a11a1199c16,MTech,CSE (AIML),1,I,Tuesday,14:00:00,15:00:00,MML,Sri P. Rajasekhar,PG-107
+9832a977-eac4-45bc-aae7-0e5d5d98deaa,MTech,CSE (Cyber Security),1,I,Monday,09:00:00,11:00:00,MFCS,Sri G. V. Siva,PG-108
+9eca2bc8-f210-43d7-a866-c86223cd072b,MTech,CSE (Cyber Security),1,I,Tuesday,09:00:00,12:00:00,ACRYP Lab (RS Lab),Dr. T. Siva Rama Krishna / Smt. MSVMS Vyshnavi,RS Lab
+a3ad7b5c-757a-4a7e-9786-605395d0e72d,MTech,CSE (Cyber Security),1,I,Wednesday,10:00:00,11:00:00,WAS,Smt. M. Lova Kumari,PG-108
+a4c39b33-6293-4f0b-aa6d-494d39d24a64,MTech,CSE (AIML),1,I,Friday,11:00:00,12:00:00,AI (Tutorial),Dr. L. Sumalatha,PG-107
+a8608fce-891e-454f-85f6-578391160a26,MTech,CSE,1,I,Thursday,16:00:00,17:00:00,HPC,Dr. K. V. Ramana,PG-208
+aa49b5de-7778-4265-9733-6c352d3bf68c,MTech,CSE,1,I,Friday,11:00:00,12:00:00,Seminar-I,Sri K. Ravi Kiran,PG-208
+aae81a7a-099b-44a5-a592-6a3089479201,MTech,CSE,1,I,Wednesday,11:00:00,12:00:00,HPC,Dr. K. V. Ramana,PG-208
+ad8252b4-9496-4053-8992-1c3424ea4ac7,MTech,CSE (Cyber Security),1,I,Friday,15:00:00,16:00:00,IRTI (Tutorial),Smt. M. Aruna,PG-108
+bb7abcca-93dd-4f30-bf2c-1ef487f39d13,MTech,CSE,1,I,Wednesday,16:00:00,17:00:00,Seminar-I,Sri K. Raghu Ram / Smt. Mythri Sridevi,PG-107
+bd9bee74-fd39-44b1-bffe-e4cebecc1421,MTech,CSE (Cyber Security),1,I,Friday,11:00:00,12:00:00,ACRYP (Tutorial),Smt. MSVMS Vyshnavi,PG-108
+c978d88c-43c1-4bde-b3a8-fd4803dd99af,MTech,CSE (AIML),1,I,Wednesday,14:00:00,15:00:00,ARVR,Smt. B. Sundara Leela,PG-107
+cb76b36f-7fe1-440d-b915-25b9cd965d72,MTech,CSE (Cyber Security),1,I,Thursday,15:00:00,17:00:00,IRTI Lab (Research Lab),Sri B. Hemanth Kumar,RS Lab
+ce937ba2-2d2b-420c-90b9-a2d80e21aa84,MTech,CSE (Cyber Security),1,I,Monday,11:00:00,12:00:00,Seminar-I,Sri B. Hemanth Kumar / Smt. MSVMS Vyshnavi,PG-108
+d47bc1ca-8a67-4225-9c7b-3caff1bfbee3,MTech,CSE (AIML),1,I,Tuesday,09:00:00,11:00:00,ADSA,Sri K. Ravi Kiran,PG-107
+d5939e98-1177-4c8a-a66d-1ab08c7f73a3,MTech,CSE,1,I,Friday,09:00:00,10:00:00,DSAA,Dr. T. Siva Rama Krishna,PG-208
+ddeef559-42af-4182-9db2-dacb8ca2752b,MTech,CSE (AIML),1,I,Wednesday,10:00:00,11:00:00,ADSA (Tutorial),Sri K. Ravi Kiran,PG-107
+e1817913-958b-4315-9303-b912597a35ad,MTech,CSE,1,I,Thursday,15:00:00,16:00:00,MSFCS (Tutorial),Dr. V.S.S.B.B.K. Sastry,PG-208
+e5c24c96-9837-42c7-a884-359609ad3569,MTech,CSE (Cyber Security),1,I,Wednesday,14:00:00,15:00:00,MFCS,Sri G. V. Siva,PG-108
+ebf86666-98da-4df4-b856-67217983e445,MTech,CSE (AIML),1,I,Friday,14:00:00,15:00:00,MML,Sri P. Rajasekhar,PG-107
+ed82532f-1780-4546-aa49-0f5a418282ab,MTech,CSE,1,I,Thursday,14:00:00,15:00:00,MSFCS,Dr. V.S.S.B.B.K. Sastry,PG-208
+f272c1d5-c637-48d6-aeff-104873aff188,MTech,CSE (AIML),1,I,Friday,10:00:00,11:00:00,AI,Dr. L. Sumalatha,PG-107

@@ -1,0 +1,199 @@
+program,branch,year,sem_roman,day,start_time,end_time,subject,professor_name,room
+MTech,CSE,1,I,Monday,09:00:00,11:00:00,Data Structures and Algorithm Analysis,Dr. T. Siva Rama Krishna,PG-208
+MTech,CSE,1,I,Monday,11:00:00,13:00:00,Soft Computing,Dr. L. Sumalatha,PG-208
+MTech,CSE,1,I,Monday,14:00:00,17:00:00,Advanced Data Warehousing and Data Mining Lab,Dr. M. H. M. Krishna Prasad,Research Lab
+MTech,CSE,1,I,Tuesday,09:00:00,11:00:00,Mathematical and Statistical Foundations of Computer Science,Dr. V.S.S.B.B.K. Sastry,PG-208
+MTech,CSE,1,I,Tuesday,11:00:00,12:00:00,Soft Computing,Dr. L. Sumalatha,PG-208
+MTech,CSE,1,I,Tuesday,14:00:00,17:00:00,Data Structures and Algorithm Analysis Lab,Dr. T. Siva Rama Krishna / Sri K. Ravi Kiran,Research Lab
+MTech,CSE,1,I,Wednesday,11:00:00,13:00:00,High Performance Computing,Smt. B. Sundara Leela,PG-208
+MTech,CSE,1,I,Wednesday,14:00:00,16:00:00,Advanced Data Warehousing and Data Mining,Dr. M. H. M. Krishna Prasad,PG-208
+MTech,CSE,1,I,Thursday,14:00:00,15:00:00,Mathematical and Statistical Foundations of Computer Science,Dr. V.S.S.B.B.K. Sastry,PG-208
+MTech,CSE,1,I,Thursday,15:00:00,16:00:00,Mathematical and Statistical Foundations of Computer Science (Tutorial),Dr. V.S.S.B.B.K. Sastry,PG-208
+MTech,CSE,1,I,Thursday,16:00:00,17:00:00,High Performance Computing,Smt. B. Sundara Leela,PG-208
+MTech,CSE,1,I,Friday,09:00:00,10:00:00,Data Structures and Algorithm Analysis,Dr. T. Siva Rama Krishna,PG-208
+MTech,CSE,1,I,Friday,10:00:00,11:00:00,Data Structures and Algorithm Analysis (Tutorial),Dr. T. Siva Rama Krishna,PG-208
+MTech,CSE,1,I,Friday,11:00:00,13:00:00,Seminar-I,Dr. K. V. Ramana / Sri K. Ravi Kiran,PG-208
+MTech,CSE,1,I,Friday,14:00:00,15:00:00,Advanced Data Warehousing and Data Mining (Tutorial),Dr. M. H. M. Krishna Prasad,PG-208
+MTech,CSE,1,I,Friday,15:00:00,16:00:00,Advanced Data Warehousing and Data Mining,Dr. M. H. M. Krishna Prasad,PG-208
+MTech,CSE (AIML),1,I,Monday,09:00:00,13:00:00,Data Wrangling Lab ,Dr. C. Chandra Sekhar / Smt. M. Kanthi Rekha,RS Lab
+MTech,CSE (AIML),1,I,Tuesday,09:00:00,11:00:00,Advanced Data Structures and Algorithms,Sri K. Ravi Kiran,PG-107
+MTech,CSE (AIML),1,I,Tuesday,11:00:00,13:00:00,Advanced Data Structures and Algorithms,Sri K. Ravi Kiran,PG-107
+MTech,CSE (AIML),1,I,Tuesday,14:00:00,16:00:00,Mathematics for Machine Learning,Sri P. Rajasekhar,PG-107
+MTech,CSE (AIML),1,I,Tuesday,16:00:00,17:00:00,High Performance Computing, Smt. B. Sundara Leela,PG-107
+MTech,CSE (AIML),1,I,Wednesday,09:00:00,10:00:00,Advanced Data Structures and Algorithms,Sri K. Ravi Kiran,PG-107
+MTech,CSE (AIML),1,I,Wednesday,10:00:00,11:00:00,Advanced Data Structures and Algorithms (Tutorial),Sri K. Ravi Kiran,PG-107
+MTech,CSE (AIML),1,I,Wednesday,14:00:00,15:00:00,Augmented Reality and Virtual Reality,Smt. B. Sundara Leela,PG-107
+MTech,CSE (AIML),1,I,Wednesday,15:00:00,17:00:00,Seminar-I,Sri K. Raghu Ram / Smt. Mythri Sridevi,PG-107
+MTech,CSE (AIML),1,I,Thursday,09:00:00,13:00:00,Artificial Intelligence Lab,Dr. L. Sumalatha / Smt. S. Usha Nag,RS Lab
+MTech,CSE (AIML),1,I,Thursday,14:00:00,15:00:00,Artificial Intelligence,Dr. L. Sumalatha,PG-107
+MTech,CSE (AIML),1,I,Friday,09:00:00,11:00:00,High Performance Computing,Smt. B. Sundara Leela,PG-107
+MTech,CSE (AIML),1,I,Friday,11:00:00,12:00:00,Artificial Intelligence,Dr. L. Sumalatha,PG-107
+MTech,CSE (AIML),1,I,Friday,12:00:00,13:00:00,Artificial Intelligence (Tutorial),Dr. L. Sumalatha,PG-107
+MTech,CSE (AIML),1,I,Friday,14:00:00,15:00:00,Mathematics for Machine Learning,Sri P. Rajasekhar,PG-107
+MTech,CSE (AIML),1,I,Friday,15:00:00,16:00:00,Mathematics for Machine Learning (Tutorial),Sri P. Rajasekhar,PG-107
+MTech,CSE (Cyber Security),1,I,Monday,09:00:00,11:00:00,Mathematical Foundations for Cyber Security,Sri G. V. Siva,PG-108
+MTech,CSE (Cyber Security),1,I,Monday,11:00:00,13:00:00,Seminar-I,Sri B. Hemanth Kumar / Smt. MSVMS Vyshnavi,PG-108
+MTech,CSE (Cyber Security),1,I,Tuesday,09:00:00,13:00:00,Applied Cryptography Lab ,Dr. T. Siva Rama Krishna / Smt. MSVMS Vyshnavi,RS Lab
+MTech,CSE (Cyber Security),1,I,Tuesday,14:00:00,15:00:00,Internet of Things Security,Smt. M. Mythri Sridevi,PG-108
+MTech,CSE (Cyber Security),1,I,Wednesday,09:00:00,11:00:00,Incident Response and Threat Intelligence,Smt. M. Aruna,PG-108
+MTech,CSE (Cyber Security),1,I,Wednesday,11:00:00,12:00:00,Web Application Security,Smt. M. Lova Kumari,PG-108
+MTech,CSE (Cyber Security),1,I,Wednesday,14:00:00,15:00:00,Mathematical Foundations for Cyber Security,Sri G. V. Siva,PG-108
+MTech,CSE (Cyber Security),1,I,Wednesday,15:00:00,16:00:00,Mathematical Foundations for Cyber Security ,Sri G. V. Siva,PG-108
+MTech,CSE (Cyber Security),1,I,Thursday,09:00:00,11:00:00,Applied Cryptography,Smt. MSVMS Vyshnavi,PG-108
+MTech,CSE (Cyber Security),1,I,Thursday,11:00:00,12:00:00,Internet of Things Security,Smt. M. Mythri Sridevi,PG-108
+MTech,CSE (Cyber Security),1,I,Thursday,14:00:00,17:00:00,Incident Response and Threat Intelligence Lab,Sri B. Hemanth Kumar,RS Lab
+MTech,CSE (Cyber Security),1,I,Friday,09:00:00,11:00:00,Web Application Security,Smt. M. Lova Kumari,PG-108
+MTech,CSE (Cyber Security),1,I,Friday,11:00:00,12:00:00,Applied Cryptography,Smt. MSVMS Vyshnavi,PG-108
+MTech,CSE (Cyber Security),1,I,Friday,12:00:00,13:00:00,Applied Cryptography (Tutorial),Smt. MSVMS Vyshnavi,PG-108
+MTech,CSE (Cyber Security),1,I,Friday,14:00:00,15:00:00,Incident Response and Threat Intelligence,Smt. M. Aruna,PG-108
+MTech,CSE (Cyber Security),1,I,Friday,15:00:00,16:00:00,Incident Response and Threat Intelligence (Tutorial),Smt. M. Aruna,PG-108
+BTech,CSE (ICP),3,II,Monday,09:00:00,11:00:00,Cloud Computing,Dr. B. Sundara Rao,UG-105
+BTech,CSE (ICP),3,II,Monday,11:00:00,13:00:00,Artificial Intelligence,Dr. A. Karuna,UG-105
+BTech,CSE (ICP),3,II,Monday,14:00:00,15:00:00,Software Project Management,Smt. K. Samatha,UG-105
+BTech,CSE (ICP),3,II,Tuesday,09:00:00,12:00:00,Compiler Design and Network Security Lab,Dr. K. Sahadevaiah / Dr. E. Suneetha / Smt. S. Usha Nag / Smt. M. Aruna,GF/FF Lab
+BTech,CSE (ICP),3,II,Tuesday,12:00:00,13:00:00,Cryptography and Network Security,Dr. O. Srinivasa Rao,UG-105
+BTech,CSE (ICP),3,II,Wednesday,09:00:00,10:00:00,Software Project Management,Smt. K. Samatha,UG-105
+BTech,CSE (ICP),3,II,Wednesday,10:00:00,11:00:00,Artificial Intelligence,Dr. A. Karuna,UG-105
+BTech,CSE (ICP),3,II,Wednesday,11:00:00,13:00:00,Compiler Design,Dr. K. Sahadevaiah,UG-105
+BTech,CSE (ICP),3,II,Wednesday,14:00:00,17:00:00,Artificial Intelligence Lab,Dr. A. Karuna / Dr. O. Srinivasa Rao / Smt. K. Mythri Sridevi / Smt. B. Sundara Leela,GF/FF Lab
+BTech,CSE (ICP),3,II,Thursday,09:00:00,10:00:00,Software Project Management,Smt. K. Samatha,UG-105
+BTech,CSE (ICP),3,II,Thursday,10:00:00,11:00:00,Cloud Computing,Dr. B. Sundara Rao,UG-105
+BTech,CSE (ICP),3,II,Thursday,11:00:00,12:00:00,Compiler Design,Dr. K. Sahadevaiah,UG-105
+BTech,CSE (ICP),3,II,Thursday,14:00:00,17:00:00,Soft Skills,Dr. Y. Jaya / Dr. S.G. D. Dhana Lakshmi / Sri S. Srinivasa Rao / Sri D. Naga Babu,UG-105
+BTech,CSE (ICP),3,II,Friday,09:00:00,11:00:00,Technical Paper Writing and IPR,Sri K. Raghu Ram,UG-105
+BTech,CSE (ICP),3,II,Friday,11:00:00,13:00:00,Cryptography and Network Security,Dr. O. Srinivasa Rao,UG-105
+BTech,CSE (ICP),3,II,Friday,14:00:00,16:00:00,OE-  II : PDBMS,Smt. M.V.S.V. Kiranmai,UG-105
+BTech,CSE (ICP),3,II,Friday,16:00:00,17:00:00,Honers:(UG RNo:104) -[Recommender Systems] Minors:(UG RNo:106)- [Principles of Database Management Systems ],"H: Sri Ch. Subhash , M: Dr. S. Chandra Shekhar",UG-105
+BTech,CSE (ICP),3,II,Saturday,09:00:00,10:00:00,OE-  II : PDBMS,Smt. M.V.S.V. Kiranmai,UG-105
+BTech,CSE (ICP),3,II,Saturday,10:00:00,12:00:00,Honers:(UG RNo:104) -[Recommender Systems] Minors:(UG RNo:106)- [Principles of Database Management Systems ],"H: Sri Ch. Subhash , M: Dr. S. Chandra Shekhar",UG-105
+BTech,CSE(ICP),3,II,Saturday,14:00:00,17:00:00,Minors : PDBMS LAB,Dr. S. Chandra Shekhar/Smt. K. Samatha / Smt. B. Sundara Leela,GroundFloor Lab
+BTech,CSE (Reg),3,II,Monday,09:00:00,11:00:00,Cloud Computing,Sri B. Hemanth Kumar,UG-105
+BTech,CSE (Reg),3,II,Monday,11:00:00,13:00:00,Artificial Intelligence,Dr. A. Karuna,UG-105
+BTech,CSE (Reg),3,II,Monday,14:00:00,15:00:00,Software Project Management,Smt. K. Samatha,UG-105
+BTech,CSE (Reg),3,II,Tuesday,09:00:00,12:00:00,Compiler Design and Network Security Lab,Dr. K. Sahadevaiah / Dr. E. Suneetha / Smt. S. Usha Nag / Smt. M. Aruna,GF/FF Lab
+BTech,CSE (Reg),3,II,Tuesday,12:00:00,13:00:00,Cryptography and Network Security,Dr. O. Srinivasa Rao,UG-105
+BTech,CSE (Reg),3,II,Wednesday,09:00:00,10:00:00,Software Project Management,Smt. K. Samatha,UG-105
+BTech,CSE (Reg),3,II,Wednesday,10:00:00,11:00:00,Artificial Intelligence,Dr. A. Karuna,UG-105
+BTech,CSE (Reg),3,II,Wednesday,11:00:00,13:00:00,Compiler Design,Dr. K. Sahadevaiah,UG-105
+BTech,CSE (Reg),3,II,Wednesday,14:00:00,17:00:00,Artificial Intelligence Lab,Dr. A. Karuna / Dr. O. Srinivasa Rao / Smt. K. Mythri Sridevi / Smt. B. Sundara Leela,GF/FF Lab
+BTech,CSE (Reg),3,II,Thursday,09:00:00,10:00:00,Software Project Management,Smt. K. Samatha,UG-105
+BTech,CSE (Reg),3,II,Thursday,10:00:00,11:00:00,Cloud Computing,Sri B. Hemanth Kumar,UG-105
+BTech,CSE (Reg),3,II,Thursday,11:00:00,12:00:00,Compiler Design,Dr. K. Sahadevaiah,UG-105
+BTech,CSE (Reg),3,II,Thursday,14:00:00,17:00:00,Soft Skills,Dr. Y. Jaya / Dr. S.G.D. Dhana Lakshmi / Sri S. Srinivasa Rao / Sri D. Naga Babu,UG-105
+BTech,CSE (Reg),3,II,Friday,09:00:00,11:00:00,Technical Paper Writing and IPR,Sri K. Raghu Ram,UG-105
+BTech,CSE (Reg),3,II,Friday,11:00:00,13:00:00,Cryptography and Network Security,Dr. O. Srinivasa Rao,UG-105
+BTech,CSE (Reg),3,II,Friday,14:00:00,16:00:00,OE-  II : PDBMS,Smt. M.V.S.V. Kiranmai,UG-105
+BTech,CSE (Reg),3,II,Friday,16:00:00,17:00:00,Honers:(UG RNo:104) -[Recommender Systems] Minors:(UG RNo:106)- [Principles of Database Management Systems ],"H: Sri Ch. Subhash , M: Dr. S. Chandra Shekhar",UG-105
+BTech,CSE (Reg),3,II,Saturday,09:00:00,10:00:00,OE-  II : PDBMS,Smt. M.V.S.V. Kiranmai,UG-105
+BTech,CSE (Reg),3,II,Saturday,10:00:00,12:00:00,Honers:(UG RNo:104) -[Recommender Systems] Minors:(UG RNo:106)- [Principles of Database Management Systems ],"H: Sri Ch. Subhash , M: Dr. S. Chandra Shekhar",UG-105
+BTech,CSE (Reg),3,II,Saturday,14:00:00,17:00:00,Minors : PDBMS LAB,Dr. S. Chandra Shekhar/Smt. K. Samatha / Smt. B. Sundara Leela,GroundFloor Lab
+BTech,CSE (AIML),3,II,Monday,09:00:00,10:00:00,Software Project Management,Smt. M. V. S. V. Kiranmai,UG-106
+BTech,CSE (AIML),3,II,Monday,10:00:00,11:00:00,Data Visualization,Dr. M. S. V. M. S. Vyshnavi,UG-106
+BTech,CSE (AIML),3,II,Monday,11:00:00,12:00:00,Deep Learning,Dr. K. Raghuram,UG-106
+BTech,CSE (AIML),3,II,Monday,14:00:00,16:00:00,Technical Paper Writing and IPR,Dr. Y. Jaya / Dr. S. G. D. Dhana Lakshmi / Sri S. Srinivasa Rao / Sri D. Naga Babu,UG-106
+BTech,CSE (AIML),3,II,Tuesday,09:00:00,10:00:00,Software Project Management,Smt. M. V. S. V. Kiranmai,UG-106
+BTech,CSE (AIML),3,II,Tuesday,10:00:00,11:00:00,Data Visualization,Dr. M. S. V. M. S. Vyshnavi,UG-106
+BTech,CSE (AIML),3,II,Tuesday,11:00:00,12:00:00,Deep Learning,Dr. K. Raghuram,UG-106
+BTech,CSE (AIML),3,II,Tuesday,14:00:00,17:00:00,Deep Learning Lab,Dr. K. Raghuram / Dr. M. S. V. M. S. Vyshnavi / Dr. A. S. N. Chakravarthy / Smt. M. V. S. V. Kiranmai,CY Lab
+BTech,CSE (AIML),3,II,Wednesday,09:00:00,12:00:00,Data Visualization Lab,Dr. M. S. V. M. S. Vyshnavi / Dr. D. N. Ramakrishnaiah / Smt. M. S. V. M. S. Vyshnavi,CY Lab
+BTech,CSE (AIML),3,II,Wednesday,12:00:00,13:00:00,Natural Language Processing,Smt. M. Kanthi Rekha,UG-106
+BTech,CSE (AIML),3,II,Wednesday,14:00:00,17:00:00,Soft Skills,Dr. Y. Jaya / Dr. S. G. D. Dhana Lakshmi / Sri S. Srinivasa Rao,UG-106
+BTech,CSE (AIML),3,II,Thursday,09:00:00,10:00:00,Software Project Management,Smt. M. V. S. V. Kiranmai,UG-106
+BTech,CSE (AIML),3,II,Thursday,10:00:00,11:00:00,Data Visualization,Dr. M. S. V. M. S. Vyshnavi,UG-106
+BTech,CSE (AIML),3,II,Thursday,11:00:00,13:00:00,Cryptography and Network Security,Dr. E. Suneetha,UG-106
+BTech,CSE (AIML),3,II,Thursday,14:00:00,15:00:00,Natural Language Processing,Smt. M. Kanthi Rekha,UG-106
+BTech,CSE (AIML),3,II,Thursday,15:00:00,16:00:00,Deep Learning,Dr. K. Raghuram,UG-106
+BTech,CSE (AIML),3,II,Friday,10:00:00,11:00:00,Natural Language Processing,Smt. M. Kanthi Rekha,UG-106
+BTech,CSE (AIML),3,II,Friday,11:00:00,12:00:00,Cryptography and Network Security,Dr. E. Suneetha,UG-106
+BTech,CSE (AIML),3,II,Friday,14:00:00,16:00:00,OE-  II : PDBMS,Smt. M.V.S.V. Kiranmai,UG-106
+BTech,CSE (AIML),3,II,Friday,16:00:00,17:00:00,Honers:(UG RNo:104) -[Recommender Systems]    Minors:(UG RNo:106)- [Principles of Database Management Systems ],"H: Sri Ch. Subhash , M: Dr. S. Chandra Shekhar",UG-106
+BTech,CSE (AIML),3,II,Saturday,09:00:00,10:00:00,OE-  II : PDBMS,Smt. M.V.S.V. Kiranmai,UG-106
+BTech,CSE (AIML),3,II,Saturday,10:00:00,12:00:00,Honers:(UG RNo:104) -[Recommender Systems] Minors:(UG RNo:106)- [Principles of Database Management Systems ],"H: Sri Ch. Subhash , M: Dr. S. Chandra Shekhar",UG-106
+BTech,CSE (AIML),3,II,Saturday,14:00:00,17:00:00,Minors : PDBMS LAB,Dr. S. Chandra Shekhar/Smt. K. Samatha / Smt. B. Sundara Leela,GroundFloor Lab
+BTech,AIML(ICP),3,II,Monday,09:00:00,10:00:00,Software Project Management,Dr. M. V. S. V. Kiranmai,UG-106
+BTech,AIML(ICP),3,II,Monday,10:00:00,11:00:00,Data Visualization,Dr. S. G. Dhana Lakshmi,UG-106
+BTech,AIML(ICP),3,II,Monday,11:00:00,12:00:00,Deep Learning,Dr. K. Raghuram,UG-106
+BTech,AIML(ICP),3,II,Monday,14:00:00,15:00:00,Technical Paper Writing & IPR,Sri K. Raghu Ram,UG-106
+BTech,AIML(ICP),3,II,Tuesday,09:00:00,10:00:00,Software Project Management,Dr. M. V. S. V. Kiranmai,UG-106
+BTech,AIML(ICP),3,II,Tuesday,10:00:00,11:00:00,Data Visualization,Dr. S. G. Dhana Lakshmi,UG-106
+BTech,AIML(ICP),3,II,Tuesday,11:00:00,12:00:00,Deep Learning,Dr. K. Raghuram,UG-106
+BTech,AIML(ICP),3,II,Tuesday,14:00:00,17:00:00,Deep Learning Lab (Cyber Security Lab),Dr. S. E. Suneetha,CY Lab
+BTech,AIML(ICP),3,II,Wednesday,09:00:00,12:00:00,Data Visualization Lab (Cyber Security Lab),Dr. S. G. Dhana Lakshmi,CY Lab
+BTech,AIML(ICP),3,II,Wednesday,12:00:00,13:00:00,Natural Language Processing,Smt. M. Kanthi Rekha,UG-106
+BTech,AIML(ICP),3,II,Wednesday,15:00:00,17:00:00,Soft Skills,Smt. M. Kanthi Rekha,UG-106
+BTech,AIML(ICP),3,II,Thursday,09:00:00,10:00:00,Software Project Management,Dr. M. V. S. V. Kiranmai,UG-106
+BTech,AIML(ICP),3,II,Thursday,10:00:00,11:00:00,Data Visualization,Dr. S. G. Dhana Lakshmi,UG-106
+BTech,AIML(ICP),3,II,Thursday,11:00:00,13:00:00,Cryptography & Network Security,Dr. E. Suneetha,UG-106
+BTech,AIML(ICP),3,II,Thursday,14:00:00,15:00:00,Natural Language Processing,Smt. M. Kanthi Rekha,UG-106
+BTech,AIML(ICP),3,II,Thursday,15:00:00,16:00:00,Deep Learning,Dr. K. Raghuram,UG-106
+BTech,AIML(ICP),3,II,Friday,10:00:00,11:00:00,Natural Language Processing,Smt. M. Kanthi Rekha,UG-106
+BTech,AIML(ICP),3,II,Friday,11:00:00,12:00:00,Cryptography & Network Security,Dr. E. Suneetha,UG-106
+BTech,AIML(ICP),3,II,Friday,14:00:00,16:00:00,OE-  II : PDBMS,Smt. M.V.S.V. Kiranmai,UG-106
+BTech,AIML(ICP),3,II,Friday,16:00:00,17:00:00,Honers:(UG RNo:104) -[Recommender Systems] Minors:(UG RNo:106)- [Principles of Database Management Systems ],"H: Sri Ch. Subhash , M: Dr. S. Chandra Shekhar",UG-106
+BTech,AIML(ICP),3,II,Saturday,09:00:00,10:00:00,OE-  II : PDBMS,Smt. M.V.S.V. Kiranmai,UG-106
+BTech,AIML(ICP),3,II,Saturday,10:00:00,11:00:00,Honers:(UG RNo:104) -[Recommender Systems] Minors:(UG RNo:106)- [Principles of Database Management Systems ],"H: Sri Ch. Subhash , M: Dr. S. Chandra Shekhar",UG-106
+BTech,AIML(ICP),3,II,Saturday,14:00:00,17:00:00,Minors : PDBMS LAB,Dr. S. Chandra Shekhar/Smt. K. Samatha / Smt. B. Sundara Leela,GroundFloor Lab
+BTech,CSE (Reg),2,II,Monday,10:00:00,12:00:00,Probability & Statistics,Smt. R. Syamala,UG-104
+BTech,CSE (Reg),2,II,Monday,12:00:00,13:00:00,Universal Human Values,Sri S. Srinivasa Rao,UG-104
+BTech,CSE (Reg),2,II,Monday,14:00:00,16:00:00,Software Engineering,Smt. M. S. V. M. S. Vyshnavi,UG-104
+BTech,CSE (Reg),2,II,Tuesday,09:00:00,12:00:00,Operating Systems Lab (Cyber Security Lab),Dr. K. V. Ramana,CY Lab
+BTech,CSE (Reg),2,II,Tuesday,14:00:00,16:00:00,Universal Human Values,Sri S. Srinivasa Rao,UG-104
+BTech,CSE (Reg),2,II,Wednesday,10:00:00,12:00:00,Operating Systems,Dr. K. V. Ramana,UG-104
+BTech,CSE (Reg),2,II,Wednesday,14:00:00,17:00:00,Database Management Systems Lab (Cyber Security Lab),Dr. S. Chandra Sekhar,CY Lab
+BTech,CSE (Reg),2,II,Thursday,09:00:00,12:00:00,Full Stack Development – I Lab (Cyber Security Lab),Dr. O. Srinivasa Rao / Sri G. V. Siva,CY Lab
+BTech,CSE (Reg),2,II,Thursday,12:00:00,13:00:00,Operating Systems,Dr. K. V. Ramana,UG-104
+BTech,CSE (Reg),2,II,Thursday,15:00:00,17:00:00,Database Management Systems,Dr. S. Chandra Sekhar,UG-104
+BTech,CSE (Reg),2,II,Friday,09:00:00,10:00:00,Software Engineering,Smt. M. S. V. M. S. Vyshnavi,UG-104
+BTech,CSE (Reg),2,II,Friday,10:00:00,11:00:00,Probability & Statistics,Smt. R. Syamala,UG-104
+BTech,CSE (Reg),2,II,Friday,11:00:00,12:00:00,Database Management Systems,Dr. S. Chandra Sekhar,UG-104
+BTech,CSE (Reg),2,II,Saturday,09:00:00,10:00:00,Design Thinking & Innovation,Dr. L. Sumalatha / Smt. G. Dhana Lakshmi,CY Lab
+BTech,CSE (Reg),2,II,Saturday,10:00:00,12:00:00,Design Thinking & Innovation Lab (Cyber Security Lab),Dr. L. Sumalatha / Smt. G. Dhana Lakshmi,CY Lab
+BTech,CSE (ICP),2,II,Monday,10:00:00,12:00:00,Probability & Statistics,Smt. R. Syamala,UG-104
+BTech,CSE (ICP),2,II,Monday,12:00:00,13:00:00,Universal Human Values – Understanding Harmony,Sri S. Srinivasa Rao,UG-104
+BTech,CSE (ICP),2,II,Monday,14:00:00,16:00:00,Software Engineering,Smt. M. S. V. M. S. Vyshnavi,UG-104
+BTech,CSE (ICP),2,II,Tuesday,09:00:00,12:00:00,Operating Systems Lab (Cyber Security Lab),Dr. K. V. Ramana,CY Lab
+BTech,CSE (ICP),2,II,Tuesday,14:00:00,16:00:00,Universal Human Values – Understanding Harmony,Sri S. Srinivasa Rao,UG-104
+BTech,CSE (ICP),2,II,Wednesday,10:00:00,12:00:00,Operating Systems,Dr. K. V. Ramana,UG-104
+BTech,CSE (ICP),2,II,Wednesday,14:00:00,17:00:00,Database Management Systems Lab (Cyber Security Lab),Dr. S. Chandra Sekhar,CY Lab
+BTech,CSE (ICP),2,II,Thursday,09:00:00,12:00:00,Full Stack Development – I Lab (Cyber Security Lab),Dr. O. Srinivasa Rao / Sri G. V. Siva,CY Lab
+BTech,CSE (ICP),2,II,Thursday,12:00:00,13:00:00,Operating Systems,Dr. K. V. Ramana,UG-104
+BTech,CSE (ICP),2,II,Thursday,15:00:00,17:00:00,Database Management Systems,Dr. S. Chandra Sekhar,UG-104
+BTech,CSE (ICP),2,II,Friday,09:00:00,10:00:00,Software Engineering,Smt. M. S. V. M. S. Vyshnavi,UG-104
+BTech,CSE (ICP),2,II,Friday,10:00:00,11:00:00,Probability & Statistics,Smt. R. Syamala,UG-104
+BTech,CSE (ICP),2,II,Friday,11:00:00,12:00:00,Database Management Systems,Dr. S. Chandra Sekhar,UG-104
+BTech,CSE (ICP),2,II,Saturday,09:00:00,10:00:00,Design Thinking & Innovation Lab,Dr. L. Sumalatha / Smt. G. Dhana Lakshmi / Smt. M. Kanthi Rekha,CY Lab
+BTech,CSE (ICP),2,II,Saturday,10:00:00,12:00:00,Design Thinking & Innovation Lab (Cyber Security Lab),Dr. L. Sumalatha / Smt. G. Dhana Lakshmi / Smt. M. Kanthi Rekha,CY Lab
+BTech,CSE (AIML),2,II,Monday,09:00:00,12:00:00,Full Stack Development – I Lab,Dr. S. S. N. Usha Devi / Sri K. Ravi Kiran,GF/FF Lab
+BTech,CSE (AIML),2,II,Monday,14:00:00,15:00:00,Database Management Systems,Dr. S. Surekha,UG-103
+BTech,CSE (AIML),2,II,Tuesday,09:00:00,11:00:00,Probability & Statistics,Smt. R. Syamala,UG-103
+BTech,CSE (AIML),2,II,Tuesday,11:00:00,12:00:00,Database Management Systems,Dr. S. Surekha,UG-103
+BTech,CSE (AIML),2,II,Tuesday,12:00:00,13:00:00,Computer Organization & Architecture,Smt. M. Kanthi Rekha,UG-103
+BTech,CSE (AIML),2,II,Tuesday,14:00:00,15:00:00,Design Thinking & Innovation Lab,Dr. K. V. Ramana / Dr. S. Surekha,GF/FF Lab
+BTech,CSE (AIML),2,II,Tuesday,15:00:00,17:00:00,Design Thinking & Innovation Lab,Dr. K. V. Ramana / Dr. S. Surekha,GF/FF Lab
+BTech,CSE (AIML),2,II,Wednesday,09:00:00,12:00:00,Database Management Systems Lab,Dr. S. Surekha,GF/FF Lab
+BTech,CSE (AIML),2,II,Wednesday,14:00:00,15:00:00,Computer Organization & Architecture,Smt. M. Kanthi Rekha,UG-103
+BTech,CSE (AIML),2,II,Wednesday,15:00:00,16:00:00,Optimization Techniques,Dr. VSSBBK Sastry M,UG-103
+BTech,CSE (AIML),2,II,Thursday,09:00:00,10:00:00,Probability & Statistics,Smt. R. Syamala,UG-103
+BTech,CSE (AIML),2,II,Thursday,10:00:00,11:00:00,Computer Organization & Architecture,Smt. M. Kanthi Rekha,UG-103
+BTech,CSE (AIML),2,II,Thursday,11:00:00,13:00:00,Machine Learning,Dr. A. Krishna Mohan,UG-103
+BTech,CSE (AIML),2,II,Thursday,14:00:00,15:00:00,Database Management Systems,Dr. S. Surekha,UG-103
+BTech,CSE (AIML),2,II,Friday,10:00:00,12:00:00,Optimization Techniques,Dr. VSSBBK Sastry M,UG-103
+BTech,CSE (AIML),2,II,Friday,12:00:00,13:00:00,Machine Learning,Dr. A. Krishna Mohan,UG-103
+BTech,CSE (AIML),2,II,Friday,14:00:00,17:00:00,Machine Learning Lab (Cyber Security Lab),Dr.A.Krishna Mohan/Dr. E. Suneetha / Sri K. Raghu Ram,Cyber Security Lab
+BTech,AIML(ICP),2,II,Monday,09:00:00,12:00:00,Full Stack Development – I Lab,Dr. A. S. N. Chakravarthy / Dr. S. S. N. Usha Devi / Sri K. Ravi Kiran,GF/FF Lab
+BTech,AIML(ICP),2,II,Monday,14:00:00,15:00:00,Database Management Systems,Dr. S. Surekha,UG-103
+BTech,AIML(ICP),2,II,Tuesday,09:00:00,11:00:00,Probability & Statistics,Smt. R. Syamala,UG-103
+BTech,AIML(ICP),2,II,Tuesday,11:00:00,12:00:00,Database Management Systems,Dr. S. Surekha,UG-103
+BTech,AIML(ICP),2,II,Tuesday,12:00:00,13:00:00,Computer Organization & Architecture,Dr. M. Kanthi Rekha,UG-103
+BTech,AIML(ICP),2,II,Tuesday,14:00:00,15:00:00,Design Thinking & Innovation,Dr. K. V. Ramana / Dr. S. Surekha/Smt. M. Kanthi Rekha/ Smt. K. Samatha,UG-103
+BTech,AIML(ICP),2,II,Tuesday,15:00:00,17:00:00,Design Thinking & Innovation Lab,Dr. K. V. Ramana / Dr. S. Surekha/Smt. M. Kanthi Rekha/ Smt. K. Samatha,GF/FF Lab
+BTech,AIML(ICP),2,II,Wednesday,09:00:00,11:00:00,Database Management Systems Lab,Dr. S. Surekha,GF/FF Lab
+BTech,AIML(ICP),2,II,Wednesday,14:00:00,15:00:00,Computer Organization & Architecture,Dr. M. Kanthi Rekha,UG-103
+BTech,AIML(ICP),2,II,Wednesday,15:00:00,16:00:00,Optimization Techniques,Dr. VSSBBK Sastry M,UG-103
+BTech,AIML(ICP),2,II,Thursday,09:00:00,10:00:00,Probability & Statistics,Smt. R. Syamala,UG-103
+BTech,AIML(ICP),2,II,Thursday,10:00:00,11:00:00,Computer Organization & Architecture,Dr. M. Kanthi Rekha,UG-103
+BTech,AIML(ICP),2,II,Thursday,11:00:00,13:00:00,Machine Learning,Dr. A. Krishna Mohan,UG-103
+BTech,AIML(ICP),2,II,Thursday,14:00:00,15:00:00,Database Management Systems,Dr. S. Surekha,UG-103
+BTech,AIML(ICP),2,II,Friday,10:00:00,12:00:00,Optimization Techniques,Dr. VSSBBK Sastry M,UG-103
+BTech,AIML(ICP),2,II,Friday,12:00:00,13:00:00,Machine Learning,Dr. A. Krishna Mohan,UG-103
+BTech,AIML(ICP),2,II,Friday,14:00:00,17:00:00,Machine Learning Lab,Dr. A. Krishna Mohan / Dr. E. Suneetha / Sri K. Raghu Ram / Smt. G. Dhana Lakshmi,Cyber Security Lab
