@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap');
+
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #0a0f14;
+  --text-primary: #e6fbff;
+  --text-secondary: #7c8a99;
+  --border-primary: rgba(34, 211, 238, 0.10);
+  --accent-primary: #3b82f6;
+  /* Bright Blue */
+  --accent-secondary: #1d4ed8;
+  --glass-bg: rgba(0, 0, 0, 0.8);
+}
+
+[data-theme='light'] {
+  --bg-primary: #f0fdff;
+  --bg-secondary: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #0e7490;
+  --border-primary: rgba(14, 116, 144, 0.12);
+  --accent-primary: #2563eb;
+  --glass-bg: rgba(255, 255, 255, 0.9);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif;
+    transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: var(--border-primary);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--accent-primary);
+    border-radius: 10px;
+  }
+
+  .vertical-text {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+  }
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
+
+@keyframes float-glow {
+  0%, 100% { opacity: 0.4; transform: translateY(0); }
+  50% { opacity: 0.8; transform: translateY(-4px); }
+}
+
+.cortex-fade-up {
+  animation: cortexFadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes cortexFadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== How CortexML Works — premium animations ===== */
+@keyframes cortex-pulse-ring {
+  0%   { transform: scale(0.85); opacity: 0.55; }
+  70%  { transform: scale(1.45); opacity: 0; }
+  100% { transform: scale(1.45); opacity: 0; }
+}
+@keyframes cortex-glow-pulse {
+  0%, 100% { box-shadow: 0 0 24px -4px var(--accent-primary), 0 0 0 0 rgba(59, 130, 246, 0.35); }
+  50%      { box-shadow: 0 0 44px -2px var(--accent-primary), 0 0 0 6px rgba(59, 130, 246, 0.08); }
+}
+@keyframes cortex-particle {
+  0%   { transform: translate3d(0,0,0) scale(0.8); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translate3d(var(--px,20px), var(--py,-30px), 0) scale(1.1); opacity: 0; }
+}
+@keyframes cortex-border-rotate {
+  to { transform: rotate(360deg); }
+}
+@keyframes cortex-connector-flow {
+  0%   { transform: translateX(-30%); opacity: 0; }
+  20%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { transform: translateX(130%); opacity: 0; }
+}
+@keyframes cortex-float-soft {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+@keyframes cortex-grid-drift {
+  0%   { background-position: 0 0; }
+  100% { background-position: 24px 24px; }
+}
+@keyframes cortex-fade-up-stagger {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.cortex-step-card {
+  position: relative;
+  isolation: isolate;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s ease,
+              box-shadow 0.35s ease;
+  animation: cortex-fade-up-stagger 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.cortex-step-card:hover {
+  transform: translateY(-4px) scale(1.008);
+  box-shadow: 0 12px 36px -16px rgba(59, 130, 246, 0.25);
+  border-color: rgba(59, 130, 246, 0.30) !important;
+}
+
+.cortex-neural-grid {
+  background-image:
+    linear-gradient(rgba(59,130,246,0.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59,130,246,0.10) 1px, transparent 1px);
+  background-size: 24px 24px;
+  animation: cortex-grid-drift 14s linear infinite;
+}
+
+.cortex-pulse-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 1.5px solid var(--accent-primary);
+  animation: cortex-pulse-ring 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+.cortex-pulse-ring.delay { animation-delay: 1.3s; }
+
+.cortex-icon-orb {
+  animation: cortex-glow-pulse 3.6s ease-in-out infinite, cortex-float-soft 5s ease-in-out infinite;
+}
+
+.cortex-particle {
+  position: absolute;
+  width: 4px; height: 4px;
+  border-radius: 9999px;
+  background: var(--accent-primary);
+  box-shadow: 0 0 10px var(--accent-primary);
+  opacity: 0;
+  animation: cortex-particle 5s ease-in-out infinite;
+}
+
+.cortex-connector {
+  position: relative;
+  overflow: hidden;
+}
+.cortex-connector::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(59,130,246,0.45), rgba(34,211,238,0.55), transparent);
+  filter: blur(0.5px);
+}
+.cortex-connector-pulse {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 22%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, #fff 50%, transparent);
+  mix-blend-mode: screen;
+  opacity: 0.9;
+  animation: cortex-connector-flow 2.8s ease-in-out infinite;
+}
+
+.cortex-step-num {
+  background: linear-gradient(135deg, #60a5fa 0%, #22d3ee 50%, #818cf8 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 0.28em;
+}
+
+.cortex-title-gradient {
+  background: linear-gradient(135deg, var(--text-primary) 0%, #60a5fa 55%, #22d3ee 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cortex-status-dot {
+  width: 5px; height: 5px; border-radius: 9999px;
+  background: #22d3ee;
+  flex-shrink: 0;
+}
+
+/* Subtle blue SVG icon — clean, no heavy glow */
+.cortex-neon-icon {
+  filter:
+    brightness(0) saturate(100%)
+    invert(45%) sepia(96%) saturate(2200%) hue-rotate(207deg) brightness(102%) contrast(101%)
+    drop-shadow(0 0 3px rgba(59, 130, 246, 0.50));
+  animation: cortex-float-soft 6s ease-in-out infinite;
+}
+
+/* Mini status chips */
+.cortex-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: border-color 0.2s ease, background 0.2s ease;
+  white-space: nowrap;
+}
+.cortex-chip-blue {
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.22);
+  color: #60a5fa;
+}
+.cortex-chip-cyan {
+  background: rgba(34, 211, 238, 0.07);
+  border: 1px solid rgba(34, 211, 238, 0.20);
+  color: #22d3ee;
+}
+.cortex-chip-violet {
+  background: rgba(139, 92, 246, 0.07);
+  border: 1px solid rgba(139, 92, 246, 0.20);
+  color: #a78bfa;
+}
+.cortex-chip-dot {
+  width: 4px; height: 4px;
+  border-radius: 9999px;
+  background: currentColor;
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
+/* ===== Left panel premium ===== */
+@keyframes cortex-shine-sweep {
+  0%   { transform: translateX(-120%) skewX(-20deg); }
+  100% { transform: translateX(240%)  skewX(-20deg); }
+}
+@keyframes cortex-cursor-blink {
+  0%, 49%  { opacity: 1; }
+  50%, 100%{ opacity: 0; }
+}
+@keyframes cortex-scan-line {
+  0%   { transform: translateY(-100%); opacity: 0; }
+  15%  { opacity: 0.4; }
+  85%  { opacity: 0.4; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+.cortex-panel {
+  position: relative;
+  isolation: isolate;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+[data-theme='light'] .cortex-panel {
+  background: rgba(255, 255, 255, 0.70);
+}
+.cortex-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid rgba(59, 130, 246, 0.18);
+  pointer-events: none;
+  transition: border-color 0.4s ease;
+  z-index: 2;
+}
+.cortex-panel:hover::before {
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.cortex-input {
+  background: rgba(10, 15, 20, 0.60);
+  border: 1px solid rgba(59, 130, 246, 0.14);
+  backdrop-filter: blur(6px);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+[data-theme='light'] .cortex-input {
+  background: rgba(240, 253, 255, 0.80);
+}
+.cortex-input:hover {
+  border-color: rgba(59, 130, 246, 0.32);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.06);
+}
+.cortex-input:focus-within, .cortex-input:focus {
+  outline: none;
+  border-color: rgba(59, 130, 246, 0.65);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.10);
+}
+
+.cortex-cta {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  box-shadow: 0 4px 16px -4px rgba(59, 130, 246, 0.35),
+              0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+  transition: transform 0.2s ease, box-shadow 0.25s ease;
+}
+.cortex-cta:hover:not(:disabled) {
+  transform: translateY(-1px) scale(1.008);
+  box-shadow: 0 8px 24px -6px rgba(59, 130, 246, 0.45),
+              0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+}
+.cortex-cta::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 40%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.12), transparent);
+  animation: cortex-shine-sweep 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.cortex-cursor {
+  display: inline-block;
+  width: 6px; height: 13px;
+  background: var(--accent-primary);
+  opacity: 0.8;
+  vertical-align: middle;
+  margin-left: 2px;
+  animation: cortex-cursor-blink 1s steps(1) infinite;
+}
+
+.cortex-scan {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  border-radius: inherit;
+}
+.cortex-scan::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  height: 25%;
+  background: linear-gradient(180deg, transparent, rgba(59, 130, 246, 0.06), transparent);
+  animation: cortex-scan-line 5s ease-in-out infinite;
+}
